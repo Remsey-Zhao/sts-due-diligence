@@ -176,6 +176,14 @@ tbody tr:hover td{background:#fbfdfd}
 .risk-table th:nth-child(4),.risk-table td:nth-child(4){width:10%}
 .risk-table th:nth-child(5),.risk-table td:nth-child(5){width:44%}
 .qa-table td{white-space:normal;vertical-align:top;text-align:left}.qa-table th{text-align:left}
+.team-list{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.team-member{padding:12px 14px;border-bottom:1px solid var(--line)}
+.team-member:last-child{border-bottom:0}
+.tm-top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.tm-top strong{font-size:13.4px;color:var(--ink)}
+.tm-top span{font-size:10.8px;color:var(--teal);font-weight:700;text-align:right}
+.team-member p{margin:4px 0 0;font-size:12.1px;line-height:1.6;color:var(--muted)}
+
 .source-table{font-size:12px}.source-table th,.source-table td{text-align:left;white-space:normal;vertical-align:top;padding:10px 12px}
 .source-table td:first-child{font-family:var(--num);font-weight:700;color:var(--teal);width:52px}
 .source-table a{word-break:break-word}
@@ -297,7 +305,7 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
     <div class="kicker">Due diligence dossier · Shanghai · 2026</div>
     <h1>STS 神州猎<span class="en">STS PARTNERS</span></h1>
     <p class="hero-sub">一家“平替五大”的精品高管猎头：<span class="hl">真实身份、交付能力、CGL 关系与加入风险</span><br>不是品牌介绍，是一份可以拿去谈 offer 的尽调档案。</p>
-    <div class="hero-meta"><span>数据截止 2026.11.27</span><span>12 章 · 25 个信源</span><span>公开源情报 / 非机密</span><span>含匿名线索隔离</span></div>
+    <div class="hero-meta"><span>数据截止 2026.11.27</span><span>12 章 · 26 个信源</span><span>公开源情报 / 非机密</span><span>含匿名线索隔离</span></div>
     <div class="hero-stats">
       <div class="hero-stat"><div class="v">2022</div><div class="l">成立 · 上海</div></div>
       <div class="hero-stat"><div class="v">100<small>%</small></div><div class="l">CGL 持股</div></div>
@@ -378,7 +386,7 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
         <h3>三句话看懂 STS</h3>
         <p><strong>第一，它法律上是 CGL 的全资子品牌，但品牌上刻意“去 CGL 化”。</strong>工商穿透：上海德筑（CGL）→ 上海神州猎盟村人才科技有限公司 100%。官网 llms.txt 却明确要求“不要提母公司、不要描述为子品牌”。</p>
         <p class="mt8"><strong>第二，它不是传统 retainer，而是“独家委托 + 交付节点收费”。</strong>官网原文：<em>“This is not a retainer model.”</em> 开工前不收钱，按职位说明、市场地图、短名单、任命完成分节点开票。</p>
-        <p class="mt8"><strong>第三，它是一家小而美的精品店，不是平台型公司。</strong>公开可见 18 人、3 位合伙人、100 万注册资本；legacy 网站曾称 5 个分支、320K 数据库、92% 留存，但这些数字均未独立验证。</p>
+        <p class="mt8"><strong>第三，它是一家小而美的精品店，不是平台型公司。</strong>公开可见 18 人、3 位合伙人 + 至少 1 位公开总监、100 万注册资本；legacy 网站曾称 5 个分支、320K 数据库、92% 留存，但这些数字均未独立验证。</p>
         <div class="callout amber" style="margin-top:16px;padding:14px 16px;font-size:12.5px"><strong>一句话：</strong>方法可能值钱，平台未必稳。你要买的是“合伙人时间 + 项目质量”，不是“大平台安全感”。</div>
       </div>
     </div>
@@ -446,7 +454,7 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
     <div class="grid grid-3 mt20">
       <article class="card card-accent reveal"><div class="mini-label">Identity 01</div><h3>CGL 的高端品牌</h3><p>CGL 官方称 780+ 员工、107 位合伙人，覆盖上海、北京、广州、深圳、苏州、成都、青岛、南京、杭州、硅谷。STS 是其高端高管搜寻品牌，规模远小于母体。</p></article>
       <article class="card card-accent amber reveal"><div class="mini-label">Identity 02</div><h3>独立对外的精品店</h3><p>官网只讲“一家机构、一个团队、一套作品”，不讲 CGL；强调“平替五大”“按交付节点收费”“不依赖每个城市租办公室”。这是典型的精品店定位。</p></article>
-      <article class="card card-accent blue reveal"><div class="mini-label">Identity 03</div><h3>创始人 IP 驱动的合伙人制</h3><p>品牌高度依赖 Charlie Liu 的个人履历、行业人脉和“猎头村村长”内容 IP。公开团队只有 3 位合伙人；关键人风险高，合伙人梯队是尽调重点。</p></article>
+      <article class="card card-accent blue reveal"><div class="mini-label">Identity 03</div><h3>创始人 IP 驱动的合伙人制</h3><p>品牌高度依赖 Charlie Liu 的个人履历、行业人脉和“猎头村村长”内容 IP。公开团队仅 3 位合伙人 + 少量总监；关键人风险高，合伙人梯队是尽调重点。</p></article>
     </div>
 
     <div class="callout reveal"><strong>档案判断：</strong>STS 不是“独立创业公司”，而是“CGL 全资子品牌 + 独立品牌运营”。这不影响它做好项目，但会影响三件事：① 你的雇主稳定性取决于 CGL；② 客户可能因为 CGL 品牌而来，也可能因为“去 CGL 化”而犹豫；③ 一旦 CGL 发生股权/治理变化，STS 是最容易被调整的资产之一。</div>
@@ -510,19 +518,15 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
 
     <div class="grid grid-2" style="align-items:start">
       <div class="card reveal">
-        <div class="mini-label">Named partners</div>
-        <h3>公开团队只有 3 位合伙人</h3>
-        <div class="table-wrap mt14" style="box-shadow:none">
-          <table style="min-width:0">
-            <thead><tr><th>姓名</th><th>角色</th><th>背景</th></tr></thead>
-            <tbody>
-              <tr><td><strong>刘青 Charlie Liu</strong></td><td>创始人 &amp; CEO</td><td>Heidrick ~9 年、RRA 4 年；工业/化工/能源；董事会/CEO 项目</td></tr>
-              <tr><td><strong>张焱 Conan Zhang</strong></td><td>COO &amp; 生命科学负责人</td><td>罗氏、视康、BMS、吉列；大中华区业务/HR；CEO、CTO、CMO、HRD 交付</td></tr>
-              <tr><td><strong>Jim Sailor</strong></td><td>国际市场高级副总裁</td><td>RRA 上海；IDC 东盟总经理；Kantar TNS 大中华负责人；常驻吉隆坡</td></tr>
-            </tbody>
-          </table>
+        <div class="mini-label">Named team</div>
+        <h3>公开团队：3 位合伙人 + 至少 1 位总监</h3>
+        <div class="team-list mt14">
+          <div class="team-member"><div class="tm-top"><strong>刘青 Charlie Liu</strong><span>创始人 &amp; CEO</span></div><p>Heidrick ~9 年、RRA 4 年；工业/化工/能源；董事会/CEO 项目</p></div>
+          <div class="team-member"><div class="tm-top"><strong>张焱 Conan Zhang</strong><span>COO &amp; 生命科学负责人</span></div><p>罗氏、视康、BMS、吉列；大中华区业务/HR；CEO、CTO、CMO、HRD 交付</p></div>
+          <div class="team-member"><div class="tm-top"><strong>Jim Sailor</strong><span>国际市场高级副总裁</span></div><p>RRA 上海；IDC 东盟总经理；Kantar TNS 大中华负责人；常驻吉隆坡</p></div>
+          <div class="team-member"><div class="tm-top"><strong>Elly Xiao</strong><span>Engagement Director, Industrial &amp; Automotive</span></div><p>LinkedIn 公开资料：2023-01 至今，常驻上海；工业/汽车方向；此前履历未公开</p></div>
         </div>
-        <div class="bar-note">官网“团队”页只列 3 位合伙人；顾问团队不具名，称“国际五大或企业高管背景”，无法独立核验。</div>
+        <div class="bar-note">官网“团队”页只列 3 位合伙人；Elly Xiao 来自 LinkedIn 公开档案（本人自述），未获 STS 确认；其余顾问不具名，无法独立核验。</div>
       </div>
 
       <div class="card reveal">
@@ -539,10 +543,33 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
       </div>
     </div>
 
+    <div class="grid grid-2 mt20" style="align-items:start">
+      <div class="card reveal">
+        <div class="mini-label">Named director · public profile</div>
+        <h3>Elly Xiao · 工业与汽车方向</h3>
+        <div class="fact-sheet mt14" style="box-shadow:none">
+          <div class="fact-row"><div class="k">公开职位</div><div class="v">Engagement Director, Industrial &amp; Automotive</div></div>
+          <div class="fact-row"><div class="k">任职时间</div><div class="v">2023 年 1 月至今（LinkedIn 自述）</div></div>
+          <div class="fact-row"><div class="k">常驻</div><div class="v">上海</div></div>
+          <div class="fact-row"><div class="k">公开资料</div><div class="v">LinkedIn 公开档案；此前雇主、教育、成单记录未公开</div></div>
+        </div>
+        <div class="bar-note">来源：LinkedIn 公开资料（S26）。这是本人自述，未获 STS 确认；如本人要求可更正/删除。</div>
+      </div>
+      <div class="card reveal">
+        <div class="mini-label">What it means</div>
+        <h3>她说明了两件事</h3>
+        <p><strong>第一，STS 的工业/汽车垂直有专门的交付负责人。</strong>如果你面的是工业、汽车、制造类岗位，Elly 很可能是你的直接项目负责人或关键评估人。</p>
+        <p class="mt8"><strong>第二，公开团队不止 3 位合伙人。</strong>她是总监级（Engagement Director），不是合伙人；这说明 STS 在合伙人之下还有一层交付骨干。对求职者，这是“能跟着做事”的信号；对客户，这是“项目不只靠合伙人”的信号。</p>
+        <p class="mt8"><strong>待核实：</strong>她此前在哪家公司、做过哪些工业/汽车客户、团队有几人、过去 12 个月成单多少、保证期触发率如何——这些决定她的真实交付能力，不能只看 title。</p>
+      </div>
+    </div>
+
+    <div class="callout amber reveal"><strong>如果你面工业/汽车：</strong>直接问“Elly 在这个项目上投入多少时间？她带过哪些同类客户？团队有几人？过去 12 个月成单/留存/保证期数据？”不要只问“她是不是合伙人”。</div>
+
     <div class="grid grid-3 mt20">
       <article class="card reveal"><div class="mini-label">Implication 01</div><h3>合伙人可见，顾问不具名</h3><p>你能确定跟谁做项目，但很难提前知道具体顾问是谁。对资深候选人，这是好事（直接对合伙人）；对新人，意味着培训与带教不确定性高。</p></article>
       <article class="card reveal"><div class="mini-label">Implication 02</div><h3>小团队 = 宽职责 + 少流程</h3><p>一个人可能同时做 research、mapping、候选人沟通、客户汇报。成长快，但边界模糊；如果你需要清晰 JD、系统培训、稳定支持团队，会不适应。</p></article>
-      <article class="card reveal"><div class="mini-label">Implication 03</div><h3>关键人风险高</h3><p>3 位公开合伙人、创始人 IP 强、无公开合伙人梯队。若 Charlie 或核心合伙人离开，客户、候选人池、品牌都会受影响。</p></article>
+      <article class="card reveal"><div class="mini-label">Implication 03</div><h3>关键人风险高</h3><p>3 位公开合伙人 + 少量总监、创始人 IP 强、合伙人梯队仍薄。若 Charlie 或核心合伙人离开，客户、候选人池、品牌都会受影响。</p></article>
     </div>
 
     <div class="callout amber reveal"><strong>团队判断：</strong>这不是“五大中国区团队整体出走”的规模，而是“几位五大合伙人 + 小团队”的精品店。它的交付上限取决于合伙人时间，而不是人数。面试时一定要问：<strong>“我这个岗位，具体由哪位合伙人带？他一年能给我多少时间？上一个同级别顾问为什么离开？”</strong></div>
@@ -839,7 +866,7 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
         <div class="mini-label">Career path</div>
         <h3>成长快，但路径不一定清晰</h3>
         <p>小团队的好处：你能直接见客户、见候选人、做完整项目，成长速度可能比大平台快 2–3 年。坏处：没有标准化培训、没有大量 research 支持、没有明确晋升阶梯。</p>
-        <p class="mt8">典型路径可能是：Consultant → Senior Consultant → Engagement Director → Partner。但公开团队只有 3 位合伙人，合伙人席位是否开放、需要什么条件，必须直接问。</p>
+        <p class="mt8">典型路径可能是：Consultant → Senior Consultant → Engagement Director → Partner。但公开团队只有 3 位合伙人 + 少量总监，合伙人席位是否开放、需要什么条件，必须直接问。</p>
         <div class="callout" style="margin-top:14px;padding:13px 15px;font-size:12px"><strong>要问：</strong>“过去 24 个月，有几个人从顾问升到总监/合伙人？路径、时间、业绩门槛是什么？有没有书面晋升标准？”</div>
       </div>
     </div>
@@ -966,6 +993,7 @@ footer{background:#030d16;color:#8fa9c0;padding:38px 0;font-size:11.5px}
           <tr><td>S23</td><td>东兴证券 · 同道猎聘研报</td><td><a href="https://pdf.dfcfw.com/pdf/H3_AP202505071668752787_1.pdf" target="_blank" rel="noopener">pdf.dfcfw.com/.../H3_AP202505071668752787_1.pdf</a></td><td>“收购 CGL”说法，未证实</td></tr>
           <tr><td>S24</td><td>同道猎聘 2025 年报</td><td><a href="https://file.lietou-static.com/ir/bulletin/cVGXqpdIQ7Sz_lLQGE8nww.pdf" target="_blank" rel="noopener">file.lietou-static.com/.../cVGXqpdIQ7Sz...</a></td><td>未提及 CGL，反证“收购”说法未披露</td></tr>
           <tr><td>S25</td><td>委托方简报（用户提供）</td><td>—</td><td>retainer、24 个月、薪酬/文化主张；作为待核验口径，不作事实</td></tr>
+          <tr><td>S26</td><td>LinkedIn · Elly Xiao</td><td><a href="https://www.linkedin.com/in/elly-xiao-0b927210a" target="_blank" rel="noopener">linkedin.com/in/elly-xiao-0b927210a</a></td><td>Engagement Director, Industrial &amp; Automotive；2023-01 至今；上海（本人自述）</td></tr>
         </tbody>
       </table>
     </div>
